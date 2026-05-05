@@ -1,201 +1,201 @@
 date,level,message,value,level_code,msg_len,anomaly
-2026-03-20 10:00:00,INFO,Connection established,106,1,22,1
-2026-03-20 10:00:11,INFO,Session started,111,1,15,1
-2026-03-20 10:00:16,INFO,Backup completed,78,1,16,1
-2026-03-20 10:00:30,INFO,Request processed,104,1,17,1
-2026-03-20 10:00:24,INFO,Request processed,107,1,17,1
-2026-03-20 10:01:35,INFO,Session started,143,1,15,1
-2026-03-20 10:00:42,INFO,Request processed,177,1,17,1
-2026-03-20 10:01:52,INFO,User login,104,1,10,1
-2026-03-20 10:02:08,INFO,File uploaded,182,1,13,1
-2026-03-20 10:01:21,INFO,File uploaded,195,1,13,1
-2026-03-20 10:02:10,INFO,Connection established,78,1,22,1
-2026-03-20 10:02:56,WARNING,Disk space low,370,2,14,1
-2026-03-20 10:02:36,WARNING,Too many requests,553,2,17,1
-2026-03-20 10:01:05,INFO,Connection established,86,1,22,1
-2026-03-20 10:01:38,INFO,Session started,59,1,15,1
-2026-03-20 10:03:45,INFO,User login,135,1,10,1
-2026-03-20 10:02:56,INFO,Request processed,90,1,17,1
-2026-03-20 10:01:25,INFO,User login,179,1,10,1
-2026-03-20 10:02:06,WARNING,Slow response time,421,2,18,1
-2026-03-20 10:04:45,INFO,File uploaded,80,1,13,1
-2026-03-20 10:01:40,INFO,Backup completed,87,1,16,1
-2026-03-20 10:06:18,INFO,User login,125,1,10,1
-2026-03-20 10:06:14,INFO,Critical anomaly spike,3595,1,22,-1
-2026-03-20 10:07:17,INFO,Connection established,194,1,22,1
-2026-03-20 10:08:00,INFO,Session started,68,1,15,1
-2026-03-20 10:08:20,WARNING,Slow response time,539,2,18,1
-2026-03-20 10:04:20,WARNING,Too many requests,588,2,17,1
-2026-03-20 10:02:15,ERROR,Database connection failed,1057,3,26,-1
-2026-03-20 10:07:56,INFO,User login,144,1,10,1
-2026-03-20 10:03:23,INFO,Critical anomaly spike,4472,1,22,1
-2026-03-20 10:06:00,WARNING,CPU usage high,575,2,14,1
-2026-03-20 10:05:41,INFO,Session started,71,1,15,1
-2026-03-20 10:02:40,INFO,File uploaded,60,1,13,1
-2026-03-20 10:09:21,INFO,Connection established,125,1,22,1
-2026-03-20 10:04:32,INFO,Request processed,130,1,17,1
-2026-03-20 10:11:40,INFO,Connection established,145,1,22,1
-2026-03-20 10:09:00,INFO,Connection established,96,1,22,1
-2026-03-20 10:03:05,INFO,Backup completed,194,1,16,1
-2026-03-20 10:06:58,INFO,Connection established,200,1,22,1
-2026-03-20 10:09:45,INFO,Backup completed,83,1,16,1
-2026-03-20 10:08:00,WARNING,Disk space low,344,2,14,1
-2026-03-20 10:08:12,INFO,Backup completed,181,1,16,1
-2026-03-20 10:14:00,INFO,File uploaded,54,1,13,1
-2026-03-20 10:10:02,INFO,File uploaded,152,1,13,1
-2026-03-20 10:13:56,INFO,Critical anomaly spike,4698,1,22,1
-2026-03-20 10:06:45,INFO,File uploaded,133,1,13,1
-2026-03-20 10:13:48,WARNING,CPU usage high,353,2,14,1
-2026-03-20 10:11:45,INFO,Connection established,167,1,22,1
-2026-03-20 10:07:12,INFO,Request processed,163,1,17,1
-2026-03-20 10:08:10,INFO,Session started,82,1,15,1
-2026-03-20 10:10:50,WARNING,CPU usage high,387,2,14,1
-2026-03-20 10:13:36,INFO,File uploaded,175,1,13,1
-2026-03-20 10:07:48,INFO,File uploaded,150,1,13,1
-2026-03-20 10:12:22,INFO,Request processed,56,1,17,1
-2026-03-20 10:12:36,INFO,File uploaded,83,1,13,1
-2026-03-20 10:07:20,WARNING,CPU usage high,413,2,14,1
-2026-03-20 10:07:28,INFO,Session started,194,1,15,1
-2026-03-20 10:13:18,ERROR,Unauthorized access detected,1091,3,28,-1
-2026-03-20 10:09:40,INFO,Connection established,158,1,22,1
-2026-03-20 10:05:54,INFO,File uploaded,152,1,13,1
-2026-03-20 10:20:00,WARNING,Too many requests,330,2,17,1
-2026-03-20 10:20:20,INFO,Backup completed,67,1,16,1
-2026-03-20 10:19:38,ERROR,Database connection failed,790,3,26,-1
-2026-03-20 10:18:54,INFO,File uploaded,79,1,13,1
-2026-03-20 10:09:36,INFO,Connection established,194,1,22,1
-2026-03-20 10:08:40,WARNING,Slow response time,302,2,18,1
-2026-03-20 10:09:54,WARNING,CPU usage high,258,2,14,-1
-2026-03-20 10:16:45,INFO,Session started,127,1,15,1
-2026-03-20 10:06:48,INFO,Backup completed,82,1,16,1
-2026-03-20 10:11:30,INFO,Session started,162,1,15,1
-2026-03-20 10:16:20,INFO,Backup completed,182,1,16,1
-2026-03-20 10:08:17,INFO,Request processed,166,1,17,1
-2026-03-20 10:08:24,INFO,Connection established,128,1,22,1
-2026-03-20 10:18:15,WARNING,Too many requests,373,2,17,1
-2026-03-20 10:18:30,INFO,Backup completed,76,1,16,1
-2026-03-20 10:07:30,ERROR,Critical anomaly spike,3491,3,22,-1
-2026-03-20 10:17:44,INFO,Backup completed,189,1,16,1
-2026-03-20 10:20:32,WARNING,Disk space low,586,2,14,1
-2026-03-20 10:10:24,INFO,Request processed,59,1,17,1
-2026-03-20 10:22:23,INFO,File uploaded,66,1,13,1
-2026-03-20 10:16:00,INFO,File uploaded,60,1,13,1
-2026-03-20 10:08:06,INFO,Critical anomaly spike,6021,1,22,-1
-2026-03-20 10:20:30,WARNING,Disk space low,490,2,14,1
-2026-03-20 10:17:59,INFO,Connection established,119,1,22,1
-2026-03-20 10:22:24,INFO,Backup completed,184,1,16,1
-2026-03-20 10:19:50,INFO,Request processed,99,1,17,1
-2026-03-20 10:24:22,WARNING,Too many requests,261,2,17,1
-2026-03-20 10:18:51,INFO,Backup completed,144,1,16,1
-2026-03-20 10:20:32,INFO,File uploaded,95,1,13,1
-2026-03-20 10:29:40,INFO,Session started,173,1,15,1
-2026-03-20 10:12:00,INFO,User login,128,1,10,1
-2026-03-20 10:25:47,INFO,Request processed,117,1,17,1
-2026-03-20 10:09:12,INFO,Request processed,88,1,17,1
-2026-03-20 10:13:57,INFO,Connection established,96,1,22,1
-2026-03-20 10:20:22,INFO,Session started,155,1,15,1
-2026-03-20 10:17:25,INFO,File uploaded,174,1,13,1
-2026-03-20 10:09:36,WARNING,Too many requests,311,2,17,1
-2026-03-20 10:24:15,WARNING,Memory usage increased,347,2,22,1
-2026-03-20 10:29:24,INFO,User login,175,1,10,1
-2026-03-20 10:26:24,INFO,File uploaded,125,1,13,1
-2026-03-20 10:20:00,INFO,Session started,92,1,15,1
-2026-03-20 10:11:47,INFO,Backup completed,137,1,16,1
-2026-03-20 10:34:00,ERROR,Failed password attempt,1131,3,23,-1
-2026-03-20 10:15:27,INFO,Request processed,66,1,17,1
-2026-03-20 10:27:44,WARNING,CPU usage high,539,2,14,1
-2026-03-20 10:15:45,ERROR,Failed password attempt,709,3,23,-1
-2026-03-20 10:26:30,INFO,Critical anomaly spike,5008,1,22,1
-2026-03-20 10:16:03,INFO,Backup completed,160,1,16,1
-2026-03-20 10:28:48,WARNING,Memory usage increased,498,2,22,1
-2026-03-20 10:36:20,WARNING,CPU usage high,540,2,14,1
-2026-03-20 10:36:40,WARNING,Memory usage increased,280,2,22,-1
-2026-03-20 10:20:21,WARNING,Slow response time,308,2,18,1
-2026-03-20 10:18:40,ERROR,Service unavailable,980,3,19,-1
-2026-03-20 10:35:47,INFO,User login,72,1,10,1
-2026-03-20 10:36:06,INFO,User login,118,1,10,1
-2026-03-20 10:13:25,INFO,Critical anomaly spike,5833,1,22,-1
-2026-03-20 10:13:32,INFO,Connection established,180,1,22,1
-2026-03-20 10:37:03,INFO,File uploaded,51,1,13,1
-2026-03-20 10:19:40,WARNING,CPU usage high,492,2,14,1
-2026-03-20 10:15:52,INFO,File uploaded,170,1,13,1
-2026-03-20 10:36:00,INFO,Backup completed,165,1,16,1
-2026-03-20 10:28:14,INFO,Critical anomaly spike,9613,1,22,-1
-2026-03-20 10:38:38,INFO,Request processed,64,1,17,1
-2026-03-20 10:24:36,INFO,Session started,74,1,15,1
-2026-03-20 10:28:56,INFO,Request processed,139,1,17,1
-2026-03-20 10:12:30,INFO,File uploaded,189,1,13,1
-2026-03-20 10:27:18,WARNING,Too many requests,460,2,17,1
-2026-03-20 10:42:20,INFO,File uploaded,90,1,13,1
-2026-03-20 10:40:32,ERROR,Timeout error,1013,3,13,-1
-2026-03-20 10:40:51,WARNING,Disk space low,384,2,14,1
-2026-03-20 10:21:40,INFO,Session started,73,1,15,1
-2026-03-20 10:39:18,WARNING,Disk space low,460,2,14,1
-2026-03-20 10:24:12,INFO,Backup completed,78,1,16,1
-2026-03-20 10:42:07,ERROR,Database connection failed,1027,3,26,-1
-2026-03-20 10:26:48,INFO,Connection established,50,1,22,1
-2026-03-20 10:18:00,WARNING,Disk space low,567,2,14,1
-2026-03-20 10:18:08,WARNING,Memory usage increased,389,2,22,1
-2026-03-20 10:34:15,INFO,File uploaded,169,1,13,1
-2026-03-20 10:25:18,WARNING,Too many requests,348,2,17,1
-2026-03-20 10:11:35,INFO,Request processed,175,1,17,1
-2026-03-20 10:35:00,INFO,File uploaded,93,1,13,1
-2026-03-20 10:30:33,ERROR,Service unavailable,974,3,19,-1
-2026-03-20 10:42:36,WARNING,Slow response time,379,2,18,1
-2026-03-20 10:16:41,INFO,Request processed,117,1,17,1
-2026-03-20 10:38:24,INFO,Critical anomaly spike,8142,1,22,-1
-2026-03-20 10:38:40,INFO,Critical anomaly spike,9762,1,22,-1
-2026-03-20 10:19:28,INFO,Request processed,146,1,17,1
-2026-03-20 10:17:09,INFO,Backup completed,73,1,16,1
-2026-03-20 10:29:36,WARNING,Disk space low,339,2,14,1
-2026-03-20 10:29:48,INFO,File uploaded,165,1,13,1
-2026-03-20 10:20:00,INFO,Critical anomaly spike,5491,1,22,1
-2026-03-20 10:25:10,INFO,Request processed,82,1,17,1
-2026-03-20 10:15:12,WARNING,Too many requests,383,2,17,1
-2026-03-20 10:43:21,INFO,Request processed,141,1,17,1
-2026-03-20 10:51:20,ERROR,Database connection failed,964,3,26,-1
-2026-03-20 10:20:40,INFO,User login,128,1,10,1
-2026-03-20 10:20:48,INFO,Request processed,122,1,17,1
-2026-03-20 10:47:06,WARNING,Memory usage increased,421,2,22,1
-2026-03-20 10:52:40,WARNING,CPU usage high,472,2,14,1
-2026-03-20 10:31:48,INFO,User login,77,1,10,1
-2026-03-20 10:18:40,INFO,Backup completed,136,1,16,1
-2026-03-20 10:48:18,INFO,Request processed,98,1,17,1
-2026-03-20 10:18:54,INFO,File uploaded,60,1,13,1
-2026-03-20 10:51:37,ERROR,Critical anomaly spike,5850,3,22,-1
-2026-03-20 10:32:48,INFO,File uploaded,110,1,13,1
-2026-03-20 10:49:30,INFO,Session started,81,1,15,1
-2026-03-20 10:49:48,WARNING,CPU usage high,435,2,14,1
-2026-03-20 10:30:37,INFO,Connection established,71,1,22,1
-2026-03-20 10:33:36,WARNING,Too many requests,389,2,17,1
-2026-03-20 10:22:32,INFO,Backup completed,173,1,16,1
-2026-03-20 10:34:00,INFO,User login,59,1,10,1
-2026-03-20 10:54:09,INFO,Session started,120,1,15,1
-2026-03-20 10:40:08,WARNING,Disk space low,576,2,14,1
-2026-03-20 10:49:01,WARNING,Too many requests,436,2,17,1
-2026-03-20 10:29:00,INFO,User login,95,1,10,1
-2026-03-20 10:55:25,INFO,User login,151,1,10,1
-2026-03-20 10:52:48,INFO,Backup completed,188,1,16,1
-2026-03-20 10:53:06,INFO,Request processed,79,1,17,1
-2026-03-20 10:29:40,INFO,File uploaded,98,1,13,1
-2026-03-20 10:29:50,INFO,Backup completed,199,1,16,1
-2026-03-20 10:15:00,WARNING,CPU usage high,332,2,14,1
-2026-03-20 11:00:20,WARNING,Memory usage increased,415,2,22,1
-2026-03-20 10:42:28,INFO,User login,82,1,10,1
-2026-03-20 10:39:39,INFO,Request processed,82,1,17,1
-2026-03-20 10:52:08,INFO,Backup completed,117,1,16,1
-2026-03-20 10:18:30,INFO,Backup completed,187,1,16,1
-2026-03-20 10:15:30,INFO,Backup completed,178,1,16,1
-2026-03-20 10:49:52,WARNING,Too many requests,512,2,17,1
-2026-03-20 10:25:04,INFO,Request processed,171,1,17,1
-2026-03-20 10:25:12,WARNING,Slow response time,509,2,18,1
-2026-03-20 10:53:50,INFO,Connection established,194,1,22,1
-2026-03-20 10:15:55,WARNING,Disk space low,488,2,14,1
-2026-03-20 10:38:24,INFO,Session started,190,1,15,1
-2026-03-20 11:04:20,WARNING,Too many requests,410,2,17,1
-2026-03-20 10:51:44,INFO,Request processed,58,1,17,1
-2026-03-20 10:55:15,INFO,User login,151,1,10,1
-2026-03-20 10:49:00,INFO,Critical anomaly spike,5420,1,22,1
-2026-03-20 10:39:24,INFO,Request processed,120,1,17,1
-2026-03-20 10:33:00,INFO,File uploaded,111,1,13,1
-2026-03-20 10:49:45,WARNING,Slow response time,539,2,18,1
+2026-03-20 10:00:00,INFO,File uploaded,82,1,13,1
+2026-03-20 10:00:13,WARNING,Critical anomaly spike,8806,2,22,-1
+2026-03-20 10:00:38,INFO,Connection established,101,1,22,1
+2026-03-20 10:00:51,WARNING,Disk space low,322,2,14,1
+2026-03-20 10:01:12,ERROR,Service unavailable,1027,3,19,-1
+2026-03-20 10:00:30,INFO,Session started,124,1,15,1
+2026-03-20 10:00:42,WARNING,Too many requests,405,2,17,1
+2026-03-20 10:01:10,INFO,Connection established,96,1,22,1
+2026-03-20 10:02:40,ERROR,Database connection failed,954,3,26,1
+2026-03-20 10:02:42,WARNING,Memory usage increased,431,2,22,1
+2026-03-20 10:03:10,INFO,Session started,136,1,15,1
+2026-03-20 10:01:06,INFO,File uploaded,100,1,13,1
+2026-03-20 10:01:48,INFO,Backup completed,167,1,16,1
+2026-03-20 10:02:49,INFO,Session started,63,1,15,1
+2026-03-20 10:01:10,WARNING,CPU usage high,399,2,14,1
+2026-03-20 10:04:15,WARNING,Slow response time,351,2,18,1
+2026-03-20 10:02:40,INFO,Connection established,60,1,22,1
+2026-03-20 10:03:24,WARNING,Disk space low,428,2,14,1
+2026-03-20 10:03:36,WARNING,Memory usage increased,434,2,22,1
+2026-03-20 10:06:01,INFO,Connection established,94,1,22,1
+2026-03-20 10:06:40,WARNING,CPU usage high,375,2,14,1
+2026-03-20 10:06:18,INFO,Backup completed,115,1,16,1
+2026-03-20 10:06:36,ERROR,Critical anomaly spike,8781,3,22,-1
+2026-03-20 10:06:54,WARNING,Too many requests,497,2,17,1
+2026-03-20 10:03:12,ERROR,Database connection failed,1011,3,26,1
+2026-03-20 10:02:05,INFO,Backup completed,145,1,16,1
+2026-03-20 10:07:48,WARNING,Critical anomaly spike,8969,2,22,-1
+2026-03-20 10:03:09,INFO,Session started,143,1,15,1
+2026-03-20 10:02:20,INFO,User login,152,1,10,1
+2026-03-20 10:06:17,INFO,File uploaded,189,1,13,1
+2026-03-20 10:10:00,WARNING,Too many requests,506,2,17,1
+2026-03-20 10:07:14,INFO,Connection established,194,1,22,1
+2026-03-20 10:05:20,INFO,Backup completed,105,1,16,1
+2026-03-20 10:03:18,ERROR,Timeout error,1105,3,13,-1
+2026-03-20 10:09:38,WARNING,Disk space low,575,2,14,1
+2026-03-20 10:03:30,INFO,Request processed,101,1,17,1
+2026-03-20 10:03:00,INFO,File uploaded,90,1,13,1
+2026-03-20 10:11:43,INFO,Request processed,170,1,17,1
+2026-03-20 10:12:40,WARNING,Slow response time,313,2,18,1
+2026-03-20 10:04:33,INFO,User login,147,1,10,1
+2026-03-20 10:06:00,INFO,Request processed,170,1,17,1
+2026-03-20 10:04:47,INFO,Request processed,165,1,17,1
+2026-03-20 10:07:00,INFO,Session started,71,1,15,1
+2026-03-20 10:11:28,ERROR,Critical anomaly spike,7358,3,22,-1
+2026-03-20 10:07:20,WARNING,Disk space low,285,2,14,1
+2026-03-20 10:13:30,WARNING,Slow response time,290,2,18,1
+2026-03-20 10:10:44,INFO,File uploaded,74,1,13,1
+2026-03-20 10:07:03,INFO,Request processed,169,1,17,1
+2026-03-20 10:08:00,INFO,Session started,85,1,15,1
+2026-03-20 10:14:42,INFO,Session started,56,1,15,1
+2026-03-20 10:08:20,INFO,User login,194,1,10,1
+2026-03-20 10:15:18,INFO,Request processed,185,1,17,1
+2026-03-20 10:08:40,WARNING,Disk space low,600,2,14,1
+2026-03-20 10:15:01,INFO,Session started,129,1,15,1
+2026-03-20 10:06:18,WARNING,Too many requests,514,2,17,1
+2026-03-20 10:08:15,ERROR,Timeout error,1078,3,13,-1
+2026-03-20 10:04:40,INFO,File uploaded,170,1,13,1
+2026-03-20 10:19:00,INFO,Backup completed,76,1,16,1
+2026-03-20 10:08:42,INFO,Request processed,171,1,17,1
+2026-03-20 10:17:42,INFO,Session started,191,1,15,1
+2026-03-20 10:07:00,INFO,File uploaded,73,1,13,1
+2026-03-20 10:17:17,INFO,Session started,53,1,15,1
+2026-03-20 10:09:18,WARNING,Disk space low,455,2,14,1
+2026-03-20 10:05:15,INFO,Connection established,97,1,22,1
+2026-03-20 10:05:20,WARNING,Too many requests,274,2,17,1
+2026-03-20 10:05:25,INFO,Request processed,157,1,17,1
+2026-03-20 10:16:30,INFO,Backup completed,194,1,16,1
+2026-03-20 10:13:24,INFO,File uploaded,129,1,13,1
+2026-03-20 10:20:24,INFO,User login,61,1,10,1
+2026-03-20 10:11:30,INFO,User login,117,1,10,1
+2026-03-20 10:17:30,INFO,User login,52,1,10,1
+2026-03-20 10:09:28,INFO,Request processed,50,1,17,1
+2026-03-20 10:07:12,INFO,Critical anomaly spike,3496,1,22,-1
+2026-03-20 10:17:02,INFO,Session started,58,1,15,1
+2026-03-20 10:17:16,INFO,Request processed,73,1,17,1
+2026-03-20 10:18:45,INFO,Session started,124,1,15,1
+2026-03-20 10:15:12,INFO,User login,81,1,10,1
+2026-03-20 10:23:06,WARNING,Memory usage increased,284,2,22,1
+2026-03-20 10:26:00,WARNING,Too many requests,555,2,17,1
+2026-03-20 10:09:13,ERROR,Failed password attempt,870,3,23,1
+2026-03-20 10:22:40,WARNING,Disk space low,444,2,14,1
+2026-03-20 10:27:00,ERROR,Failed password attempt,1010,3,23,1
+2026-03-20 10:16:24,INFO,User login,131,1,10,1
+2026-03-20 10:23:31,INFO,Request processed,172,1,17,1
+2026-03-20 10:07:00,INFO,Request processed,104,1,17,1
+2026-03-20 10:22:40,INFO,Connection established,98,1,22,1
+2026-03-20 10:14:20,INFO,Session started,103,1,15,1
+2026-03-20 10:20:18,INFO,Request processed,101,1,17,1
+2026-03-20 10:23:28,INFO,Critical anomaly spike,7990,1,22,-1
+2026-03-20 10:23:44,INFO,User login,79,1,10,1
+2026-03-20 10:13:30,WARNING,Slow response time,365,2,18,1
+2026-03-20 10:12:08,INFO,Request processed,149,1,17,1
+2026-03-20 10:26:04,ERROR,Unauthorized access detected,1099,3,28,-1
+2026-03-20 10:10:51,INFO,Request processed,93,1,17,1
+2026-03-20 10:23:30,INFO,Connection established,61,1,22,1
+2026-03-20 10:23:45,INFO,Request processed,148,1,17,1
+2026-03-20 10:19:12,INFO,Backup completed,193,1,16,1
+2026-03-20 10:32:20,WARNING,Memory usage increased,550,2,22,1
+2026-03-20 10:26:08,INFO,Session started,76,1,15,1
+2026-03-20 10:11:33,INFO,Connection established,78,1,22,1
+2026-03-20 10:26:40,INFO,Request processed,69,1,17,1
+2026-03-20 10:31:59,INFO,Session started,69,1,15,1
+2026-03-20 10:25:30,INFO,Request processed,84,1,17,1
+2026-03-20 10:30:54,INFO,Request processed,74,1,17,1
+2026-03-20 10:22:32,ERROR,Failed password attempt,1194,3,23,-1
+2026-03-20 10:08:45,ERROR,Timeout error,745,3,13,-1
+2026-03-20 10:14:08,INFO,Backup completed,86,1,16,1
+2026-03-20 10:23:11,INFO,Session started,125,1,15,1
+2026-03-20 10:25:12,INFO,File uploaded,52,1,13,1
+2026-03-20 10:34:31,INFO,Connection established,63,1,22,1
+2026-03-20 10:27:30,INFO,Request processed,76,1,17,1
+2026-03-20 10:35:09,INFO,File uploaded,135,1,13,1
+2026-03-20 10:29:52,INFO,User login,81,1,10,1
+2026-03-20 10:22:36,WARNING,CPU usage high,441,2,14,1
+2026-03-20 10:24:42,INFO,Session started,183,1,15,1
+2026-03-20 10:19:10,INFO,Backup completed,128,1,16,1
+2026-03-20 10:30:56,INFO,Session started,173,1,15,1
+2026-03-20 10:25:21,WARNING,Disk space low,501,2,14,1
+2026-03-20 10:15:44,INFO,Critical anomaly spike,6828,1,22,-1
+2026-03-20 10:37:41,ERROR,Database connection failed,750,3,26,-1
+2026-03-20 10:20:00,INFO,File uploaded,118,1,13,1
+2026-03-20 10:28:14,INFO,Connection established,148,1,22,1
+2026-03-20 10:24:24,INFO,Request processed,51,1,17,1
+2026-03-20 10:26:39,INFO,Backup completed,84,1,16,1
+2026-03-20 10:12:24,INFO,User login,62,1,10,1
+2026-03-20 10:31:15,WARNING,Too many requests,427,2,17,1
+2026-03-20 10:16:48,INFO,Backup completed,135,1,16,1
+2026-03-20 10:23:17,WARNING,Memory usage increased,274,2,22,1
+2026-03-20 10:14:56,INFO,Request processed,93,1,17,1
+2026-03-20 10:40:51,INFO,Connection established,80,1,22,1
+2026-03-20 10:34:40,INFO,Connection established,85,1,22,1
+2026-03-20 10:17:28,WARNING,Slow response time,347,2,18,1
+2026-03-20 10:17:36,WARNING,Memory usage increased,300,2,22,1
+2026-03-20 10:15:31,INFO,Backup completed,64,1,16,1
+2026-03-20 10:15:38,INFO,Request processed,86,1,17,1
+2026-03-20 10:40:30,INFO,Connection established,112,1,22,1
+2026-03-20 10:15:52,WARNING,Slow response time,379,2,18,1
+2026-03-20 10:27:24,WARNING,Slow response time,323,2,18,1
+2026-03-20 10:36:48,INFO,File uploaded,112,1,13,1
+2026-03-20 10:39:23,INFO,Session started,52,1,15,1
+2026-03-20 10:42:00,INFO,File uploaded,200,1,13,1
+2026-03-20 10:42:18,INFO,Connection established,96,1,22,1
+2026-03-20 10:47:20,INFO,Connection established,142,1,22,1
+2026-03-20 10:33:22,INFO,Connection established,159,1,22,1
+2026-03-20 10:33:36,INFO,Request processed,86,1,17,1
+2026-03-20 10:45:55,INFO,File uploaded,195,1,13,1
+2026-03-20 10:24:20,WARNING,Slow response time,405,2,18,1
+2026-03-20 10:24:30,ERROR,Database connection failed,780,3,26,1
+2026-03-20 10:32:04,INFO,User login,88,1,10,1
+2026-03-20 10:44:42,INFO,Request processed,125,1,17,1
+2026-03-20 10:37:30,INFO,Request processed,126,1,17,1
+2026-03-20 10:47:49,INFO,File uploaded,87,1,13,1
+2026-03-20 10:25:20,ERROR,Unauthorized access detected,1110,3,28,-1
+2026-03-20 10:12:45,INFO,Connection established,105,1,22,1
+2026-03-20 10:20:32,INFO,Request processed,173,1,17,1
+2026-03-20 10:49:05,INFO,Critical anomaly spike,4408,1,22,-1
+2026-03-20 10:31:12,INFO,Session started,98,1,15,1
+2026-03-20 10:49:43,INFO,Request processed,192,1,17,1
+2026-03-20 10:36:52,INFO,Request processed,81,1,17,1
+2026-03-20 10:18:33,INFO,Session started,159,1,15,1
+2026-03-20 10:45:20,WARNING,Critical anomaly spike,7499,2,22,-1
+2026-03-20 10:16:06,INFO,Critical anomaly spike,9903,1,22,-1
+2026-03-20 10:43:12,INFO,Backup completed,115,1,16,1
+2026-03-20 10:40:45,INFO,Request processed,91,1,17,1
+2026-03-20 10:43:44,ERROR,Database connection failed,962,3,26,1
+2026-03-20 10:52:15,WARNING,Slow response time,266,2,18,1
+2026-03-20 10:47:02,INFO,User login,117,1,10,1
+2026-03-20 10:25:03,INFO,Connection established,70,1,22,1
+2026-03-20 10:39:12,INFO,Session started,73,1,15,1
+2026-03-20 10:16:54,INFO,Critical anomaly spike,6132,1,22,-1
+2026-03-20 10:42:30,INFO,File uploaded,193,1,13,1
+2026-03-20 10:19:57,INFO,Connection established,52,1,22,1
+2026-03-20 10:43:00,INFO,User login,164,1,10,1
+2026-03-20 10:14:25,WARNING,CPU usage high,585,2,14,1
+2026-03-20 10:37:42,INFO,Connection established,63,1,22,1
+2026-03-20 10:52:30,INFO,Backup completed,171,1,16,1
+2026-03-20 10:46:56,INFO,User login,93,1,10,1
+2026-03-20 10:14:45,INFO,File uploaded,126,1,13,1
+2026-03-20 10:26:42,INFO,Connection established,190,1,22,1
+2026-03-20 10:50:43,ERROR,Failed password attempt,767,3,23,1
+2026-03-20 10:54:00,ERROR,Timeout error,907,3,13,-1
+2026-03-20 10:33:11,WARNING,CPU usage high,555,2,14,1
+2026-03-20 10:24:16,INFO,User login,58,1,10,1
+2026-03-20 10:42:42,INFO,Backup completed,52,1,16,1
+2026-03-20 11:01:20,INFO,Connection established,105,1,22,1
+2026-03-20 10:33:55,INFO,File uploaded,142,1,13,1
+2026-03-20 10:43:24,INFO,User login,90,1,10,1
+2026-03-20 10:15:35,INFO,Request processed,195,1,17,1
+2026-03-20 10:18:48,INFO,Session started,185,1,15,1
+2026-03-20 10:31:30,INFO,User login,190,1,10,1
+2026-03-20 10:31:40,INFO,User login,163,1,10,1
+2026-03-20 11:03:40,INFO,File uploaded,66,1,13,1
+2026-03-20 10:44:48,WARNING,Memory usage increased,445,2,22,1
+2026-03-20 10:51:28,WARNING,CPU usage high,382,2,14,1
+2026-03-20 10:29:06,INFO,Session started,71,1,15,1
+2026-03-20 10:42:15,INFO,Session started,54,1,15,1
+2026-03-20 10:22:52,INFO,Request processed,106,1,17,1
+2026-03-20 10:16:25,INFO,File uploaded,152,1,13,1
+2026-03-20 10:56:06,INFO,File uploaded,109,1,13,1
+2026-03-20 10:53:04,WARNING,Too many requests,511,2,17,1
