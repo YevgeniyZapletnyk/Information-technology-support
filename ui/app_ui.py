@@ -20,7 +20,7 @@ CURRENT_REPORT_PATH = None
 
 def load_config():
     default_config = {
-        "version": "1.0",
+        "version": "1.1",
         "contamination": 0.1,
         "theme_color": "#e6f2ff"
     }
@@ -262,7 +262,11 @@ def run_app():
             save_path = filedialog.asksaveasfilename(
                 title="Зберегти звіт",
                 defaultextension=".csv",
-                filetypes=[("CSV files", "*.csv"), ("Text files", "*.txt")]
+                filetypes=[
+                    ("CSV files", "*.csv"),
+                    ("JSON files", "*.json"),
+                    ("Text files", "*.txt")
+                ]
             )
 
             if not save_path:

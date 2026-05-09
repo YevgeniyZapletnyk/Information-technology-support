@@ -1,0 +1,5 @@
+date,level,message,value,level_code,msg_len,anomaly
+2026-03-20 10:15:21,INFO,User login,100,1,10,1
+2026-03-20 10:16:21,WARNING,CPU high,400,2,8,1
+2026-03-20 10:17:21,ERROR,Failure,900,3,7,-1
+2026-03-20 10:18:21,INFO,Upload,120,1,6,1

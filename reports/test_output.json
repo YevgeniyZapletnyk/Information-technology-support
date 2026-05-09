@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-03-20 10:15:21",
+    "level": "INFO",
+    "message": "User login",
+    "value": 100,
+    "level_code": 1,
+    "msg_len": 10,
+    "anomaly": 1
+  },
+  {
+    "date": "2026-03-20 10:16:21",
+    "level": "WARNING",
+    "message": "CPU high",
+    "value": 400,
+    "level_code": 2,
+    "msg_len": 8,
+    "anomaly": 1
+  },
+  {
+    "date": "2026-03-20 10:17:21",
+    "level": "ERROR",
+    "message": "Failure",
+    "value": 900,
+    "level_code": 3,
+    "msg_len": 7,
+    "anomaly": -1
+  },
+  {
+    "date": "2026-03-20 10:18:21",
+    "level": "INFO",
+    "message": "Upload",
+    "value": 120,
+    "level_code": 1,
+    "msg_len": 6,
+    "anomaly": 1
+  }
+]
